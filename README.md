@@ -1,4 +1,4 @@
-# 🚕 Uber-Style Ride Booking System
+# 🚕 Uber-Style Ride Matching System
 
 A backend ride-booking and driver-matching system built using **Java, Spring Boot, Redis, Apache Kafka, MySQL, and Docker**.
 
